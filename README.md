@@ -123,7 +123,7 @@ Download and install [QGroundControl](http://qgroundcontrol.com/) for mission pl
   	  
 ## Testings And Experimentation
 
-### P/PID Tuning of the controller
+### P/PID Tuning of the controllers (Rate, Attitude, Vel & Pos)
 - Please read all the sub-sections under [this documentation section](https://docs.px4.io/main/en/config_mc/index.html)
 - Each section is important to understand the modes to be set for tuning different controllers
 - For controller architecture read the [advance controller tuning section](https://docs.px4.io/main/en/config_mc/pid_tuning_guide_multicopter), its is recommended to know how all these things work especially for developing custom UAVs and firmware too for references
